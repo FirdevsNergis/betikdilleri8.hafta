@@ -1,0 +1,18 @@
+import yfinance as yf # local de pip install yfinance yazıp enterladık ve terminalde bunları yazdık.
+apple = yf.Ticker("thyao")
+
+*****************************
+import yfinance as yf
+apple = yf.Ticker("THYAO.IS")
+print(apple.info) 
+**********************
+import yfinance as yf
+dat = yf.Ticker("THYAO.IS")
+dat.history(period='1mo')
+df=dat.history(period='1mo')
+print(data.info)
+
+global-local değişkenlerin anlamı 
+
+****************************** 
+
